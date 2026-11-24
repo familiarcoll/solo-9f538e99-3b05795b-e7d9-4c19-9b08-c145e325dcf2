@@ -1,3 +1,5 @@
 fastapi==0.115.6
 uvicorn[standard]==0.34.0
 pydantic==2.10.4
+# WebSocket 上报入口（uvicorn[standard] 也会传递安装；此处显式约束已实测区间）
+websockets>=10.4,<18
